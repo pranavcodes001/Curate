@@ -1,3 +1,14 @@
+## Download (Android)
+
+**[Download Curate.apk](https://github.com/pranavcodes001/Curate/releases/latest/download/Curate.apk)**
+
+1. Open this page on an Android phone and tap the link.
+2. Open the downloaded file and allow installation if your phone asks.
+3. The first load may take up to a minute while the server wakes up. If it fails, try again.
+
+Android only.
+
+
 # HN Clarity Backend — MVP v1
 
 Minimal backend to fetch Hacker News top stories, cache them in Redis, and serve a paginated feed API.
